@@ -1,3 +1,7 @@
+# set vs dictionary
+# In Python, a set is an unordered collection of unique elements.
+# A dictionary is a collection of key-value pairs.
+
 s={1,4,5,3,33,90}
 print("Set:", s) 
 
