@@ -14,3 +14,9 @@ echo 'alias pip=pip3' >> ~/.zshrc && source ~/.zshrc
 
 # vars and datatypes
 - string, number, boolean, float, none
+
+# big data types
+- list, tuple, set, dictionary
+
+# dictionary methods
+- get(), update(), keys(), values(), items(), clear(), pop(), popitem(), copy(), fromkeys()
